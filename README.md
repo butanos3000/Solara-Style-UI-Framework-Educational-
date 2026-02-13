@@ -1,3 +1,10 @@
+Version: ![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
+Status: ![Status](https://img.shields.io/badge/status-active-success)
+
+License: ![License](https://img.shields.io/badge/license-MIT-green)
+
+
 #🌌 Solara-Style UI Framework
 
 > A modern modular UI framework inspired by advanced game overlay designs.
