@@ -150,3 +150,10 @@ Free to use for educational and research purposes.
 ## 👨‍💻 Author
 
 Created as a software architecture study project.
+
+
+
+
+## 🎬 Preview
+![SOLARAEXECUTORROBLOX2026INSTALACINFCILYRPIDA-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/ed7d18ec-bbf4-4fb8-879d-892f830ca868)
+
